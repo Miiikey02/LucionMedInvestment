@@ -8,7 +8,8 @@
    {"asset": "ATG-106", "target": "TCE", "indication": "肿瘤", "stage": "未披露", "partner": "K2 Therapeutics", "source": "报告"},
    {"asset": "CLDN18.2 ADC", "target": "CLDN18.2", "indication": "肿瘤", "stage": "未披露", "partner": "", "source": "报告"}]},
   "先声再明": {"items": [
-   {"asset": "SIM0660", "target": "CD79a×CD19×CD3 三特异性抗体", "indication": "B 细胞淋巴瘤与 B 细胞介导疾病", "stage": "临床前", "partner": "罗氏", "source": "报告"}]},
+   {"asset": "SIM0660", "target": "CD79a×CD19×CD3 三特异性抗体", "indication": "B 细胞淋巴瘤与 B 细胞介导疾病", "stage": "临床前", "partner": "罗氏", "source": "报告"},
+   {"asset": "恩沃利单抗", "target": "皮下注射 PD-L1 单域抗体", "indication": "MSI-H/dMMR 晚期实体瘤", "stage": "已上市", "stage_note": "2026 年 11 月 20 日由附条件批准转为完全批准，新增 600 mg 每 3 周给药方案", "partner": "康宁杰瑞、思路迪", "source": "动态 2026-11-20"}]},
   "思璞锐": {"items": [
    {"asset": "SPR2015", "target": "KRAS G12D（ON）非降解型分子胶", "indication": "结直肠癌等 RAS 突变肿瘤", "stage": "临床前", "partner": "默沙东", "source": "报告"}]},
   "格博生物（GluBio）": {"items": [
@@ -119,7 +120,12 @@
    {"asset": "HRS-2329", "target": "", "indication": "RAS 突变或扩增晚期实体瘤", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准，拟开展联合抗肿瘤治疗 Ib/II 期研究", "partner": "", "source": "动态 2026-11-18"},
    {"asset": "HRS-6093", "target": "KRAS G12D 口服抑制剂", "indication": "", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"},
    {"asset": "SHR-9839（皮下）", "target": "人源化抗体", "indication": "晚期实体瘤", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"},
-   {"asset": "HRS-4642", "target": "KRAS G12D 抑制剂（脂质体）", "indication": "", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"}],
+   {"asset": "HRS-4642", "target": "KRAS G12D 抑制剂（脂质体）", "indication": "", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"},
+   {"asset": "海曲泊帕乙醇胺片", "target": "TPO 受体激动剂", "indication": "ITP、重型再生障碍性贫血、化疗所致血小板减少症，拟扩展慢性肝病相关血小板减少症", "stage": "已上市", "stage_note": "2026 年 11 月 20 日慢性肝病相关血小板减少症上市申请获 NMPA 受理", "partner": "", "source": "动态 2026-11-20"},
+   {"asset": "瑞坦宁（注射用磷罗拉匹坦帕洛诺司琼）", "target": "NK1 与 5-HT3 受体拮抗剂复方", "indication": "高度和中度致吐性化疗引起的恶心呕吐", "stage": "已上市", "stage_note": "2026 年 11 月 20 日中度致吐性化疗适应症获批", "partner": "", "source": "动态 2026-11-20"},
+   {"asset": "HRS-5635", "target": "HBV siRNA", "indication": "慢性乙型肝炎", "stage": "II 期", "stage_note": "II 期结果 AASLD 2026 口头报告，400 mg 每 4 周为 III 期推荐剂量", "partner": "", "source": "动态 2026-11-19"},
+   {"asset": "HR091506", "target": "非布司他缓释片（黄嘌呤氧化酶抑制剂）", "indication": "痛风伴高尿酸血症", "stage": "申报上市", "stage_note": "III 期达到主要终点，ACR 2026 口头报告，上市申请 2026 年 2 月获受理", "partner": "", "source": "动态 2026-11-19"},
+   {"asset": "瑞普泊肽（HRS9531）", "target": "GLP-1/GIP 双受体激动剂", "indication": "肥胖或超重、2 型糖尿病", "stage": "申报上市", "stage_note": "GEMINI-1 III 期全文 2026 年 11 月发表于 JAMA，减重和 2 型糖尿病上市申请均已受理", "partner": "", "source": "动态 2026-11-17"}],
    "note": "多款减重、肿瘤与自免产品"}
  }
 }
