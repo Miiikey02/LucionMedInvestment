@@ -115,7 +115,11 @@
   "镁信健康": {"platform": true, "note": "医药多元支付平台"},
   "思派健康": {"platform": true, "note": "企业健康保险经纪与企康服务平台"},
   "恒瑞医药": {"items": [
-   {"asset": "HRS-7535", "target": "", "indication": "", "stage": "未披露", "partner": "Kailera（海外权益）", "source": "报告"}],
+   {"asset": "HRS-7535", "target": "", "indication": "", "stage": "未披露", "partner": "Kailera（海外权益）", "source": "报告"},
+   {"asset": "HRS-2329", "target": "", "indication": "RAS 突变或扩增晚期实体瘤", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准，拟开展联合抗肿瘤治疗 Ib/II 期研究", "partner": "", "source": "动态 2026-11-18"},
+   {"asset": "HRS-6093", "target": "KRAS G12D 口服抑制剂", "indication": "", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"},
+   {"asset": "SHR-9839（皮下）", "target": "人源化抗体", "indication": "晚期实体瘤", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"},
+   {"asset": "HRS-4642", "target": "KRAS G12D 抑制剂（脂质体）", "indication": "", "stage": "IND", "stage_note": "2026 年 11 月 18 日获 NMPA 临床试验批准", "partner": "", "source": "动态 2026-11-18"}],
    "note": "多款减重、肿瘤与自免产品"}
  }
 }

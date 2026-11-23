@@ -1,6 +1,71 @@
 {
- "last_run": "2026-11-17",
+ "last_run": "2026-11-23",
  "items": [
+  {
+   "id": "2026-11-20-思派健康-CEO调整",
+   "date": "2026-11-20",
+   "found_at": "2026-11-23",
+   "type": "团队",
+   "entity_type": "company",
+   "entity": "思派健康",
+   "title": "马旭广改任总裁，李继接任首席执行官",
+   "summary": "调整自 2026 年 11 月 20 日起生效，马旭广继续担任董事会主席和执行董事，负责海外业务战略规划，李继由总裁改任首席执行官，负责日常运营管理和投资决策。",
+   "source_name": "智通财经（英为财情转载）",
+   "source_url": "https://cn.investing.com/news/stock-market-news/article-3679181",
+   "evidence": "B"
+  },
+  {
+   "id": "2026-11-18-百利天恒-BMS第二笔里程碑付款",
+   "date": "2026-11-18",
+   "found_at": "2026-11-23",
+   "type": "BD 与授权",
+   "entity_type": "company",
+   "entity": "百利天恒",
+   "title": "全资子公司 SystImmune 收到百时美施贵宝第二笔 2.5 亿美元里程碑付款",
+   "summary": "款项来自 iza-bren（伦康依隆妥单抗）全球战略合作，公司累计收到 13 亿美元，含 8 亿美元首付款和两笔 2.5 亿美元里程碑付款，后续开发、注册和销售里程碑付款最高 71 亿美元。",
+   "source_name": "每日经济新闻（凤凰网转载）",
+   "source_url": "https://news.ifeng.com/c/8yAey9DTF9O",
+   "evidence": "B"
+  },
+  {
+   "id": "2026-11-18-恒瑞医药-五款药物获批临床",
+   "date": "2026-11-18",
+   "found_at": "2026-11-23",
+   "type": "临床",
+   "entity_type": "company",
+   "entity": "恒瑞医药",
+   "title": "公司及三家子公司五款在研药物获 NMPA 临床试验批准",
+   "summary": "获批品种为 HRS-2329 片、KRAS G12D 抑制剂 HRS-6093 片、注射用 SHR-9839（皮下）、KRAS G12D 抑制剂 HRS-4642 注射液和抗 PD-L1 单抗阿得贝利单抗注射液，其中 HRS-2329 拟开展 RAS 突变或扩增晚期实体瘤 Ib/II 期联合研究，五个项目累计研发投入约 20.48 亿元。",
+   "source_name": "每日经济新闻",
+   "source_url": "https://www.nbd.com.cn/articles/2026-11-18/4651649.html",
+   "evidence": "B"
+  },
+  {
+   "id": "2026-11-18-科伦博泰-刘革新辞任主席",
+   "date": "2026-11-18",
+   "found_at": "2026-11-23",
+   "type": "团队",
+   "entity_type": "company",
+   "entity": "科伦博泰",
+   "title": "创始人刘革新辞任董事会主席，刘思川当选主席",
+   "summary": "科伦药业与科伦博泰同日公告，刘革新同时辞去科伦药业董事长，继续担任科伦博泰非执行董事，刘思川出任科伦药业董事长并继续担任总经理，公司称辞任为更好支持公司持续发展。",
+   "source_name": "雷达财经（钛媒体转载）",
+   "source_url": "https://www.tmtpost.com/8213633.html",
+   "evidence": "C"
+  },
+  {
+   "id": "2026-11-18-耀速科技-战略融资",
+   "date": "2026-11-18",
+   "found_at": "2026-11-23",
+   "type": "融资",
+   "entity_type": "company",
+   "entity": "耀速科技",
+   "title": "完成数千万元新一轮战略融资",
+   "summary": "投资方包括上海国投先导和石药国方基金，资金用于建设器官芯片、AI 与自动化实验融合的 3D Bio Intelligence 平台，以及人源化生物数据和 AI 模型能力。",
+   "source_name": "投资界",
+   "source_url": "https://news.pedaily.cn/202611/572051.shtml",
+   "evidence": "C"
+  },
   {
    "id": "2026-11-16-Corxel-CX11二期完整数据",
    "date": "2026-11-16",
