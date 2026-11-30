@@ -1,6 +1,71 @@
 {
- "last_run": "2026-11-23",
+ "last_run": "2026-11-30",
  "items": [
+  {
+   "id": "2026-11-26-环状 RNA-环码生物A+轮",
+   "date": "2026-11-26",
+   "found_at": "2026-11-30",
+   "type": "融资",
+   "entity_type": "route",
+   "entity": "环状 RNA",
+   "title": "环码生物完成数千万美元 A+ 轮融资",
+   "summary": "复健资本领投，老股东跟投，资金用于缺血性心脏病管线 HM2002 临床试验、下肢缺血管线 HM2003 临床开发、体内 CAR-T 与体内 CAR-M 进入临床，以及建设深圳 AI 研发中心。",
+   "source_name": "投资界",
+   "source_url": "https://news.pedaily.cn/202611/572454.shtml",
+   "evidence": "C"
+  },
+  {
+   "id": "2026-11-26-小核酸（siRNA）-贝普若韦生中国获批",
+   "date": "2026-11-26",
+   "found_at": "2026-11-30",
+   "type": "临床",
+   "entity_type": "track",
+   "entity": "小核酸（siRNA）",
+   "title": "GSK 反义寡核苷酸药物贝普若韦生获 NMPA 批准用于慢性乙肝功能性治愈",
+   "summary": "联合核苷（酸）类似物使用，获批依据 B-Well 1 和 B-Well 2 两项 III 期研究，共纳入 1838 名患者，中国亚组基线 HBsAg 不超过 3000 IU/mL 者功能性治愈率 24%，此前已在日本、美国、加拿大获批。",
+   "source_name": "新华网",
+   "source_url": "https://www.news.cn/health/20261127/32235d39d1d34ac9b00a158ff3c8e507/c.html",
+   "evidence": "B"
+  },
+  {
+   "id": "2026-11-26-普洛药业-小儿法罗培南钠颗粒获批",
+   "date": "2026-11-26",
+   "found_at": "2026-11-30",
+   "type": "临床",
+   "entity_type": "company",
+   "entity": "普洛药业",
+   "title": "全资子公司康裕制药小儿法罗培南钠颗粒获 NMPA 药品注册证书",
+   "summary": "按化学药品 4 类获批，视同通过仿制药一致性评价，证书编号 2026S04177，该品种 2025 年国内销售额约 1380 万元。",
+   "source_name": "公司公告（中财网转载）",
+   "source_url": "https://www.cfi.net.cn/p20261126000853.html",
+   "evidence": "B"
+  },
+  {
+   "id": "2026-11-24-先通医药-港交所上市",
+   "date": "2026-11-24",
+   "found_at": "2026-11-30",
+   "type": "融资",
+   "entity_type": "company",
+   "entity": "先通医药",
+   "title": "在港交所主板挂牌上市，首日收盘较发行价下跌 23.08%",
+   "summary": "发售价定为招股区间下限每股 52 港元，全球发售 656.1 万股 H 股，所得款项净额约 2.766 亿港元，公开发售认购 5228.77 倍，国际发售认购 3.01 倍，未引入基石投资者，首日收报 40 港元，总市值约 26 亿港元。",
+   "source_name": "澎湃新闻",
+   "source_url": "https://www.thepaper.cn/newsDetail_forward_34547836",
+   "evidence": "B"
+  },
+  {
+   "id": "2026-11-24-三生制药-3SC002中美IND",
+   "date": "2026-11-24",
+   "found_at": "2026-11-30",
+   "type": "临床",
+   "entity_type": "company",
+   "entity": "三生制药",
+   "title": "凝血因子 XI 单抗 3SC002 获中美两国 IND 批准",
+   "summary": "美国获批用于血栓栓塞疾病的预防或治疗，中国获批用于骨科大手术术后静脉血栓栓塞症预防，公司称其为该靶点唯一进入临床阶段的保留单抗结构的国产长效单抗。",
+   "source_name": "三生制药官网",
+   "source_url": "https://www.3sbio.com/news/details.aspx?id=380",
+   "evidence": "B"
+  },
   {
    "id": "2026-11-21-仿制药与集采品种-单抗类全国联盟集采启动",
    "date": "2026-11-21",
