@@ -349,7 +349,7 @@ footer img{height:30px;width:auto}
       <a href="#overview" data-v="overview">总览</a>
       <a href="#tracks" data-v="tracks">细分赛道<span class="num">16</span></a>
       <a href="#routes" data-v="routes">技术路线<span class="num">64</span></a>
-      <a href="#companies" data-v="companies">企业库<span class="num">48</span></a>
+      <a href="#companies" data-v="companies">企业库<span class="num" id="coCount"></span></a>
       <a href="#updates" data-v="updates">动态<span class="num" id="updCount"></span></a>
       <a href="#report" data-v="report">报告全文</a>
     </nav>
@@ -553,7 +553,7 @@ function feedHTML(items,emptyMsg){
       ${u.summary?`<div class="note" style="margin-top:3px;font-size:14px">${inline(u.summary)}</div>`:''}
       <div class="fm"><span class="pill p-保持观察">${esc(u.type)}</span><span class="tag-ev">证据 ${esc(u.evidence||'C')}</span>${u.source_url?`<a href="${esc(u.source_url)}" target="_blank" rel="noopener">${esc(u.source_name||'来源')}</a>`:esc(u.source_name||'')}</div></div></div>`;}).join('')}</div>`;
 }
-function feedEmpty(){return U.last_run?`截至 ${esc(U.last_run)} 的每周检索中，未发现需要记录的新事件。`:'每周一上午自动检索 48 家企业与路线建议跟踪标的的融资、BD 与授权、临床和监管事件，核实后的条目会出现在这里。';}
+function feedEmpty(){return U.last_run?`截至 ${esc(U.last_run)} 的每周检索中，未发现需要记录的新事件。`:`每周一上午自动检索 ${D.companies.length} 家企业与路线建议跟踪标的的融资、BD 与授权、临床和监管事件，核实后的条目会出现在这里。`;}
 
 // ---------- DNA helix
 let helixStop=null;
@@ -623,7 +623,7 @@ function vOverview(){
     <div class="facts">
       <a class="fact" href="#tracks"><b>16</b><span>细分赛道</span></a>
       <a class="fact" href="#routes"><b>64</b><span>技术路线</span></a>
-      <a class="fact" href="#companies"><b>48</b><span>头部企业</span></a>
+      <a class="fact" href="#companies"><b>${D.companies.length}</b><span>头部企业</span></a>
       <a class="fact" href="#routes"><b>${focus.length}</b><span>重点跟踪路线</span></a>
       <a class="fact" href="#updates"><b>${U.items.length}</b><span>报告后动态</span></a>
     </div></div></section>
@@ -727,7 +727,7 @@ function vRoute(id){
 }
 function companyCard(c){const n=updatesFor('company',c.name).length;return `<a class="card" href="#company-${c.id}">${n?`<span class="badge">${n} 条动态</span>`:''}<b>${esc(c.name)}</b><span class="meta">${esc(c.track)} · ${esc(c.model)}</span><p>${esc(c.tech)}</p>${miniPipe(c)}</a>`;}
 function vCompanies(){
-  return `<div class="wrap stack"><div class="page-head"><div class="eyebrow">企业库</div><h1>48 家头部企业</h1>
+  return `<div class="wrap stack"><div class="page-head"><div class="eyebrow">企业库</div><h1>${D.companies.length} 家头部企业</h1>
   <p class="lede">每家含技术范式与核心资产、融资、BD 与授权、业务模式、核心团队、已进入的投资机构与逐家分析。可按投资机构名筛选，例如高瓴、礼来亚洲。</p></div>
   ${askBar(['高瓴投资了哪些企业，分别在哪个赛道','哪些企业已完成大额海外授权','列出估值压力较大的企业及原因'])}
   <div class="controls"><input id="cq" class="field" type="search" placeholder="筛选企业、技术、机构、团队" value="${esc(S.cq)}" style="flex:1 1 260px">
@@ -801,7 +801,7 @@ addEventListener('hashchange',route);
 // ---------- AI research assistant (runs in the browser; the model call goes through the AI gateway)
 const GATEWAY=String(D.config?.ai_gateway_url||'').replace(/\/+$/,'');
 const AI={ready:false,checked:false,health:null,turns:[],busy:false,ctl:null,cur:null,src:{}};
-const RULES=`你是鲁信创投「医药赛道研究库」的 AI 研究助手，服务于生命科学投资团队。资料库包括《医药全产业链细分赛道筛选与头部企业研究报告》（撰写人杨诚，数据截止 2026 年 11 月 17 日）的 16 个细分赛道、64 条技术路线、48 家头部企业及其研发管线，以及报告后每周检索的公开动态。
+const RULES=`你是鲁信创投「医药赛道研究库」的 AI 研究助手，服务于生命科学投资团队。资料库包括《医药全产业链细分赛道筛选与头部企业研究报告》（撰写人杨诚，数据截止 2026 年 11 月 17 日）的 16 个细分赛道、64 条技术路线、${D.companies.length} 家头部企业及其研发管线，以及报告后每周检索的公开动态。
 回答规则
 1 先用工具查资料库，以资料库为准；回答中提到的赛道、路线、企业名称用【】括起，并与资料库中的名称一致，例如【艾博生物】【小激活 RNA（RNAa）】。
 2 保留原文中的「推断」标注和证据等级；报告后动态要写明日期和来源，并说明它不改变报告打分。
@@ -1060,6 +1060,6 @@ $('#q').addEventListener('keydown',e=>{const as=[...document.querySelectorAll('#
   if(e.key==='Enter'&&as.length){location.hash=as[Math.max(sel,0)].getAttribute('href');$('#results').hidden=true;e.target.blur();}
   if(e.key==='Escape')$('#results').hidden=true;});
 $('#results').addEventListener('click',e=>{if(e.target.closest('a'))$('#results').hidden=true;});
-$('#updCount').textContent=U.items.length||'';
+$('#updCount').textContent=U.items.length||''; $('#coCount').textContent=D.companies.length;
 route();
 </script>

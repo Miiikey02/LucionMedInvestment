@@ -9,3 +9,9 @@ node_modules/
 
 # the source report stays on this machine; only the built site is published
 source/*.docx
+
+# delivered Word files stay local
+output/
+
+# candidate lists and render checks stay local
+review/

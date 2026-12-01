@@ -18,6 +18,14 @@ For each watched entity, search the web for events dated inside the window. Grou
 
 Track-level policy events use `entity_type: "track"` with the exact track name from `api/tracks.json`.
 
+Coverage: there is no cap on the number of items. Record every event that passes step 3, however many there are.
+- Search each of the 48 companies on its own at least once (Chinese name, plus the English name for companies with overseas activity). Grouped queries are only a first pass, and a group query that returns nothing does not clear the companies in it.
+- Search each watched route target on its own as well. Grouped queries are fine for the overseas targets.
+- Search each of the 16 tracks for policy and regulatory events (NMPA, FDA, 医保局, 集采, export control, BIOSECURE, outbound investment rules).
+- Also scan weekly deal and financing roundups (for example YAFO weekly, 医药魔方, 动脉网, 投资界 weekly financing lists) and HKEX, SSE and SZSE announcements for the window, and match them against the watched entities.
+- Include smaller events that still meet a type in the list above, such as an IND approval, a first patient dosed, a conference data release, a milestone payment, an IPO pricing or listing, or a senior executive change.
+- In the report, list the entities with no event found, so the coverage can be checked.
+
 ## 3. Verify before writing
 - Each item needs a source URL you opened, and the event date must fall inside the window. Use the human-readable page URL, never an API or JSON endpoint.
 - Evidence grade: A for regulators, exchange filings and peer-reviewed papers; B for company announcements and authoritative media; C for trade media and databases. Never record D-level material such as company self-reported claims without a disclosure.
