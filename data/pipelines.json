@@ -804,6 +804,2179 @@
     }
    ],
    "note": "多款减重、肿瘤与自免产品"
+  },
+  "惠和生物": {
+   "items": [
+    {
+     "asset": "CC312",
+     "target": "CD19×CD3×CD28 三抗 TCE",
+     "indication": "系统性红斑狼疮",
+     "stage_note": "2024 年 8 月获 NMPA 批准 SLE 临床，EULAR 2026 披露静脉与皮下制剂早期数据，具体期别未披露",
+     "partner": "无",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "CC312",
+     "target": "CD19×CD3×CD28 三抗 TCE",
+     "indication": "B 细胞血液恶性肿瘤",
+     "stage_note": "IND 获 FDA 与 NMPA 批准，具体期别未披露",
+     "partner": "无",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "TriTE 实体瘤与 FIC 项目",
+     "target": "未披露",
+     "indication": "实体瘤等",
+     "stage_note": "多个项目接近 IND 申报（企业自述）",
+     "partner": "无",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "泽安生物": {
+   "items": [
+    {
+     "asset": "LTZ-301",
+     "target": "CD79b 髓系细胞衔接器",
+     "indication": "复发难治 B 细胞非霍奇金淋巴瘤，拓展自免适应症",
+     "stage_note": "2025 年 2 月获 FDA IND，美国 I 期 2025 年 9 月启动（NCT07121946）",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "LTZ-232",
+     "target": "EpCAM 髓系细胞衔接器",
+     "indication": "实体瘤与恶性腹水",
+     "stage_note": "IND 准备阶段，计划推进 IND 与 I 期",
+     "partner": "无",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "LTZ-233",
+     "target": "未披露",
+     "indication": "实体瘤",
+     "stage_note": "发现阶段",
+     "partner": "无",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "GSK 合作项目",
+     "target": "未披露",
+     "indication": "血液肿瘤与实体瘤",
+     "stage_note": "至多四个项目共同开发",
+     "partner": "GSK（首付款 5000 万美元，独家许可选择权）",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "礼来合作项目",
+     "target": "未披露",
+     "indication": "自身免疫病",
+     "stage_note": "研究合作",
+     "partner": "礼来（两位数百万美元首付款加股权投资）",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "康诺亚": {
+   "items": [
+    {
+     "asset": "司普奇拜单抗（康悦达，CM310）",
+     "target": "IL-4Rα",
+     "indication": "成人特应性皮炎、慢性鼻窦炎伴鼻息肉、季节性过敏性鼻炎",
+     "stage_note": "三项成人适应症自 2026 年 1 月纳入医保，青少年 AD 与结节性痒疹上市申请获受理",
+     "partner": "无",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "CM336",
+     "target": "BCMA×CD3",
+     "indication": "轻链型淀粉样变性、自免性血细胞减少、干燥综合征",
+     "stage_note": "轻链型淀粉样变性 II 期入组中，2026 年 5 月获突破性疗法认定；自免性血细胞减少 I/II 期；干燥综合征 Ib 期 2026 年 7 月启动",
+     "partner": "吉利德与 Lakefront（海外权益，经收购 Ouro 取得）",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "CM355（PRO-203）",
+     "target": "CD20×CD3",
+     "indication": "系统性硬化症等 B 细胞相关自免病",
+     "stage_note": "2026 年 6 月系统性硬化症首例给药，期别未披露",
+     "partner": "未披露",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "CM512",
+     "target": "TSLP×IL-13 长效双抗",
+     "indication": "慢性鼻窦炎伴鼻息肉，拓展哮喘、COPD、AD 等",
+     "stage_note": "II 期达到全部终点后启动 III 期",
+     "partner": "无",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "CMG901（AZD0901）",
+     "target": "Claudin18.2 ADC",
+     "indication": "胃癌",
+     "stage_note": "阿斯利康全球一线胃癌 III 期 2026 年初首例入组",
+     "partner": "阿斯利康",
+     "stage": "III 期",
+     "source": "报告"
+    }
+   ]
+  },
+  "和铂医药": {
+   "items": [
+    {
+     "asset": "HBM7020",
+     "target": "BCMA×CD3 重链抗体 TCE",
+     "indication": "B 细胞相关自身免疫病",
+     "stage_note": "早期临床，具体期别未披露",
+     "partner": "大塚制药（大中华区以外权益）",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "HBM9161（巴托利单抗）",
+     "target": "FcRn",
+     "indication": "重症肌无力",
+     "stage_note": "国内 III 期阳性，BLA 已递交",
+     "partner": "未披露",
+     "stage": "申报上市",
+     "source": "报告"
+    },
+    {
+     "asset": "HBM9378",
+     "target": "TSLP",
+     "indication": "哮喘、COPD",
+     "stage_note": "哮喘 II 期，COPD II 期首例给药",
+     "partner": "Windward Bio（海外权益）",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "HBM7575",
+     "target": "TSLP 双抗（超长效）",
+     "indication": "特应性皮炎、哮喘",
+     "stage_note": "AD I 期首例给药，哮喘 IND 获批",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "HBM4003（prusulubart）",
+     "target": "CTLA-4",
+     "indication": "肿瘤",
+     "stage_note": "2026 年 2 月授权 Solstice Oncology",
+     "partner": "Solstice Oncology",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "HBM7004",
+     "target": "B7H4×CD3",
+     "indication": "实体瘤",
+     "stage_note": "IND 获批",
+     "partner": "无",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "HBM2001",
+     "target": "TL1A×IL23p19",
+     "indication": "炎症性肠病等（推断）",
+     "stage_note": "IND 获批",
+     "partner": "无",
+     "stage": "IND",
+     "source": "报告"
+    }
+   ]
+  },
+  "恩沐生物": {
+   "items": [
+    {
+     "asset": "CMG1A46",
+     "target": "CD3×CD19×CD20 三抗 TCE",
+     "indication": "系统性红斑狼疮、狼疮肾炎（GSK 开发），原为白血病与淋巴瘤",
+     "stage_note": "交易时中美血液肿瘤 I 期，GSK 计划 2025 年启动狼疮 I 期，2026 年进展未披露",
+     "partner": "GSK（全球权益，首付款 3 亿美元）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "BR115",
+     "target": "HER2 三抗（TRIAD 平台）",
+     "indication": "HER2 阳性实体瘤",
+     "stage_note": "2024 年 1 月获 NMPA 临床批准",
+     "partner": "博锐生物",
+     "stage": "IND",
+     "source": "报告"
+    }
+   ],
+   "note": "其他自研管线未公开披露"
+  },
+  "达歌生物": {
+   "items": [
+    {
+     "asset": "DEG6498",
+     "target": "HuR 分子胶降解剂（CRBN 依赖）",
+     "indication": "实体瘤，扩展队列含 BRAF 突变结直肠癌",
+     "stage_note": "NCT07244835，2025 年 11 月启动，中国中心入组，计划 100 例",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "两个免疫项目",
+     "target": "未披露",
+     "indication": "免疫疾病",
+     "stage_note": "2026 年 5 月称即将进入临床前开发",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "武田合作项目",
+     "target": "武田选定的多个靶点",
+     "indication": "肿瘤、神经科学、炎症",
+     "stage_note": "达到约定阶段后移交武田开发与商业化",
+     "partner": "武田",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "迪拓生物": {
+   "items": [
+    {
+     "asset": "罗氏合作分子胶降解剂项目",
+     "target": "罗氏选定的多个靶点",
+     "indication": "肿瘤、免疫",
+     "stage_note": "2026 年 10 月签约，处于发现阶段",
+     "partner": "罗氏",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "自研分子胶降解剂",
+     "target": "未披露（在研靶点约 200 个，据外媒援引公司口径）",
+     "indication": "肿瘤、免疫、神经退行性与代谢疾病",
+     "stage_note": "尚无项目进入临床",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "标新生物": {
+   "items": [
+    {
+     "asset": "GT818",
+     "target": "RSK 双功能降解剂",
+     "indication": "晚期恶性肿瘤（含实体瘤）",
+     "stage_note": "2026 年 7 月获 CDE 默示许可，8 月公告获 FDA IND，中国进入 I 期",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "GT919",
+     "target": "IKZF1/3 分子胶",
+     "indication": "复发难治多发性骨髓瘤",
+     "stage_note": "2021 年报道计划 2022 年进入 I 期，当前期别未披露",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "GT929",
+     "target": "IKZF1/3 分子胶",
+     "indication": "弥漫大 B 细胞淋巴瘤",
+     "stage_note": "2021 年动物模型数据，后续进展未披露",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "GT939",
+     "target": "IKZF2 降解剂",
+     "indication": "实体瘤",
+     "stage_note": "2021 年口径，后续进展未披露",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "公司称已有三个项目进入临床，除 GT818 外另两个项目名称未在公司公告中列明"
+  },
+  "普递瑞": {
+   "items": [
+    {
+     "asset": "PDR-001",
+     "target": "α-突触核蛋白 肽类降解剂（AAV 局部表达，非 CRBN）",
+     "indication": "早中期原发性帕金森病",
+     "stage_note": "2025 年 12 月瑞金医院 IIT 完成首例入组，注册 IND 推进中",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "小分子分子胶与口服 PROTAC",
+     "target": "未披露",
+     "indication": "CNS 与炎症疾病",
+     "stage_note": "平台阶段",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "海创药业": {
+   "items": [
+    {
+     "asset": "氘恩扎鲁胺软胶囊（海纳安，HC-1119）",
+     "target": "AR 抑制剂（氘代）",
+     "indication": "mCRPC；高风险生化复发前列腺癌",
+     "stage_note": "2025 年 5 月获批 mCRPC，2025 年 12 月进入医保；BCR 适应症 2026 年 7 月获批开展 III 期",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "HP518",
+     "target": "口服 AR PROTAC",
+     "indication": "mCRPC；AR 阳性三阴乳腺癌",
+     "stage_note": "中国 II 期完成入组，2026 年 8 月暂停单药临床转向联合用药；FDA 授予三阴乳腺癌快速通道（行业媒体口径）",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "HP570",
+     "target": "口服 VAV1 分子胶降解剂",
+     "indication": "自身免疫与慢性炎症疾病",
+     "stage_note": "FDA IND 获批，中国 IND 审评中，I 期即将启动",
+     "partner": "Evommune（大中华区以外）",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "HP537",
+     "target": "口服 p300/CBP 降解剂",
+     "indication": "血液肿瘤",
+     "stage_note": "2026 年 8 月暂停募投追加",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ]
+  },
+  "大睿生物": {
+   "items": [
+    {
+     "asset": "RN0361",
+     "target": "APOC3 siRNA",
+     "indication": "高甘油三酯血症",
+     "stage_note": "2024 年二季度进入临床，美国 IND 于 2025 年 3 月获批（数据库口径）",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "RN0191",
+     "target": "PCSK9 siRNA",
+     "indication": "高胆固醇血症",
+     "stage_note": "澳大利亚与中国 I 期完成，推进 II 期",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "PCSK9 与 Lp(a) 双靶 siRNA",
+     "target": "PCSK9 与 Lp(a)",
+     "indication": "心血管疾病",
+     "stage_note": "2025 年底进入临床（宣称全球首个）",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "ALK7 RNAi 候选药物",
+     "target": "ALK7 siRNA（脂肪组织递送）",
+     "indication": "肥胖",
+     "stage_note": "期别未披露，推断为临床前",
+     "partner": "罗氏（全球独家授权）",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "另有肾病、心肌病、IgA 肾病、癫痫与阿尔茨海默病等早期项目"
+  },
+  "时安生物": {
+   "items": [
+    {
+     "asset": "SA030",
+     "target": "ALK7 siRNA（STORK 脂肪组织递送）",
+     "indication": "肥胖与心血管代谢疾病",
+     "stage_note": "时安负责至 I 期结束",
+     "partner": "GSK（大中华区以外全球权益）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "SA1211",
+     "target": "HBV 与 PD-L1 双靶 GalNAc siRNA",
+     "indication": "慢性乙型肝炎",
+     "stage_note": "NCT07275918，吉林大学第一医院完成首例给药",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    }
+   ],
+   "note": "宣称 10 余条 siRNA 管线进入临床，其余管线名称与期别未披露"
+  },
+  "中美瑞康": {
+   "items": [
+    {
+     "asset": "RAG-17",
+     "target": "SOD1 siRNA（SCAD 鞘内递送）",
+     "indication": "SOD1 突变肌萎缩侧索硬化症",
+     "stage_note": "NCT06556394，国内 5 家中心，2026 年 8 月完成全部队列入组",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "RAG-01",
+     "target": "saRNA（LiCO 偶联）",
+     "indication": "BCG 无应答高危非肌层浸润性膀胱癌",
+     "stage_note": "I 期完全缓解率 67%，FDA 快速通道，推进 II 期",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "RAG-18",
+     "target": "saRNA 上调 utrophin（全身给药）",
+     "indication": "杜氏肌营养不良症",
+     "stage_note": "研究者发起临床研究进行中，准备 IND",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "RAG-1C",
+     "target": "saRNA",
+     "indication": "眼科",
+     "stage_note": "获临床试验许可（行业媒体口径）",
+     "partner": "",
+     "stage": "IND",
+     "source": "报告"
+    }
+   ],
+   "note": "代谢管线推进 IND，具体品种未披露"
+  },
+  "维瓦提德": {
+   "items": [
+    {
+     "asset": "未披露",
+     "target": "肝外递送 siRNA 与 ASO",
+     "indication": "CNS 与炎症疾病（行业媒体口径）",
+     "stage_note": "临床前优化与 IND 支持性研究，种子轮报道称计划 2026 年递交 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "具体管线未披露"
+  },
+  "前沿生物": {
+   "items": [
+    {
+     "asset": "GSK 授权产品一",
+     "target": "siRNA（代码未披露）",
+     "indication": "未披露",
+     "stage_note": "前沿负责中国 I 期",
+     "partner": "GSK（全球独家）",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "GSK 授权产品二",
+     "target": "siRNA（代码未披露）",
+     "indication": "未披露",
+     "stage_note": "前沿完成 IND 支持性研究",
+     "partner": "GSK（全球独家）",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "FB7013",
+     "target": "补体单靶 siRNA",
+     "indication": "IgA 肾病",
+     "stage_note": "已递交 IND，是否为 GSK 授权产品未披露",
+     "partner": "",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "FB7011",
+     "target": "凝集素途径与替代途径双靶 siRNA",
+     "indication": "IgA 肾病",
+     "stage_note": "IND-enabling",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "FB7023",
+     "target": "PCSK9 与 Lp(a) 双靶 siRNA",
+     "indication": "血脂异常与 ASCVD",
+     "stage_note": "IND-enabling，计划 2027 年 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "FB7033",
+     "target": "HSD17B13 与 CIDEB 双靶 siRNA",
+     "indication": "MASH",
+     "stage_note": "IND-enabling，计划 2027 年 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "艾可宁（艾博韦泰）",
+     "target": "HIV-1 融合抑制剂",
+     "indication": "HIV-1 感染",
+     "stage_note": "2018 年获批，每周一次",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    }
+   ],
+   "note": "GSK 授权的两款产品可能与 FB7013 等存在重叠，公司未披露"
+  },
+  "创芯国际": {
+   "platform": true,
+   "note": "肿瘤类器官培养与药敏检测平台，面向医院个体化用药与药企新药评价"
+  },
+  "大橡科技": {
+   "platform": true,
+   "note": "器官芯片与类器官芯片产品及药效评价服务，覆盖科研、药企早期研发与临床药敏"
+  },
+  "艾玮得生物": {
+   "platform": true,
+   "note": "器官芯片试剂、芯片与智能成像设备加 AI 分析，面向药物评价与化妆品评价"
+  },
+  "丹望医疗": {
+   "platform": true,
+   "note": "再生医学与肿瘤类器官模型平台，提供药敏检测、新药筛选与类器官芯片服务"
+  },
+  "黑玉科学": {
+   "platform": true,
+   "note": "微流控类器官芯片与智能设备、人源类器官样本库及数据库与 AI 软件"
+  },
+  "艾名医学": {
+   "platform": true,
+   "note": "类器官试剂仪器、药敏检测与药企类器官库服务，兼任 ISoOR 中国秘书处"
+  },
+  "辐联医药": {
+   "items": [
+    {
+     "asset": "[225Ac]Ac-FL-020",
+     "target": "PSMA 锕-225 放射性配体",
+     "indication": "转移性去势抵抗性前列腺癌（mCRPC）",
+     "stage_note": "全球 I 期（NCT06492122），获 FDA 快速通道，计划随机 II 期剂量优化",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "[225Ac]Ac-FL-261",
+     "target": "c-MET 锕-225 偶联药物",
+     "indication": "非鳞非小细胞肺癌等实体瘤",
+     "stage_note": "公司称已进入临床阶段，具体期别未披露",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "FL-091",
+     "target": "NTSR1 小分子放射性配体",
+     "indication": "NTSR1 阳性实体瘤",
+     "stage_note": "由合作方推进 I 期",
+     "partner": "SK Biopharmaceuticals（全球独家授权）",
+     "stage": "I 期",
+     "source": "报告"
+    }
+   ],
+   "note": "全部管线来自自研 UniRDC 发现平台，公司预计 2026 年底拥有三个临床阶段项目"
+  },
+  "砹尔法纽克莱": {
+   "platform": true,
+   "note": "砹-211 等医用同位素加速器生产与配送平台，兼做临床前核药 CRO 与 CDMO；企业称有肝癌、肺癌、甲状腺癌、乳腺癌方向的核药项目，具体资产未披露"
+  },
+  "晶核生物": {
+   "items": [
+    {
+     "asset": "JH02（177Lu-JH020002）",
+     "target": "PSMA 177Lu 放射性配体",
+     "indication": "PSMA 阳性转移性去势抵抗性前列腺癌（mCRPC）",
+     "stage_note": "I/II 期（CTR20233508）I 期部分已完成入组，B 轮资金用于确证性临床；企业称获中美 IND",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "68Ga-JH03 / 177Lu-JH04",
+     "target": "未披露（诊疗一体化配对）",
+     "indication": "多瘤种实体瘤",
+     "stage_note": "基于 IIT 数据进入 I/II 期",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    }
+   ],
+   "note": "另有双靶点与新靶点核药处于临床前或临床转化阶段，未披露具体资产"
+  },
+  "诺宇医药": {
+   "items": [
+    {
+     "asset": "68Ga-NYM096",
+     "target": "CAIX 小分子 PET 显像剂",
+     "indication": "透明细胞肾细胞癌，不确定肾脏肿块鉴别",
+     "stage_note": "2026 年 8 月获 FDA 突破性疗法与快速通道认定，计划启动中美 I 期",
+     "partner": "",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "68Ga-NY104",
+     "target": "CAIX 小分子 PET 显像剂",
+     "indication": "透明细胞肾细胞癌",
+     "stage_note": "北京协和医院研究者发起 II 期诊断研究（NCT05902377），申办方为中国医学科学院",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "68Ga/177Lu-NY108（177Lu-NYM032）",
+     "target": "PSMA 诊疗一体化",
+     "indication": "前列腺癌",
+     "stage_note": "IIT 阶段，注册临床期别未披露",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ],
+   "note": "公司称管线覆盖泌尿、消化等 10 余个靶点；另销售榫卯核药自动化合成模块"
+  },
+  "中国同辐": {
+   "platform": true,
+   "note": "中核集团旗下同位素与核药全产业链平台，核药分部 2025 年收入 40.20 亿元，6 款核药处于 III 期，并对外供应镥-177、碳-14 等医用同位素"
+  },
+  "嘉晨西海": {
+   "items": [
+    {
+     "asset": "JCXH-213",
+     "target": "CD19 体内 CAR-T（mRNA-tLCNP）",
+     "indication": "B 细胞肿瘤，SSc、SLE、ITP",
+     "stage_note": "研究者发起临床研究阶段，2025 年 3 月首例给药，2026 年 4 月披露首例 SSc 数据（企业披露）",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "JCXH-211",
+     "target": "srRNA 编码 IL-12",
+     "indication": "晚期实体瘤，单药及联合 PD-1 类检查点抑制剂",
+     "stage_note": "2024 年 7 月获 FDA 静脉给药 I/II 期 IND，2026 年 3 月宣布进入 II 期",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "JCXH-221",
+     "target": "多聚抗原 mRNA 新冠疫苗",
+     "indication": "新冠预防",
+     "stage_note": "2022 年 11 月获 FDA I/II 期 IND，后续进展未披露",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "JCXH-113",
+     "target": "结核治疗性疫苗",
+     "indication": "结核",
+     "stage_note": "企业披露拟 2026 年下半年提交 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "下一代 srRNA 与多靶点 CAR 体内 CAR-T 处于临床前"
+  },
+  "先博生物": {
+   "items": [
+    {
+     "asset": "SNC103",
+     "target": "CD19 通用型 CAR-NK",
+     "indication": "中重度系统性红斑狼疮",
+     "stage_note": "企业披露 SRI-4 应答率 100%，计划 2027 年启动注册性确证临床",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "SNC116",
+     "target": "慢病毒载体体内 CAR-T，靶点未披露",
+     "indication": "未披露",
+     "stage_note": "医科院肿瘤医院研究者发起的临床研究，拟推进注册临床",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "SNC109",
+     "target": "双 CAR-T 加 BiTE 装甲",
+     "indication": "恶性胶质瘤",
+     "stage_note": "2024 年 3 月报道已获 FDA 孤儿药资格与 CDE 临床默示许可，后续进展未披露",
+     "partner": "",
+     "stage": "IND",
+     "source": "报告"
+    }
+   ]
+  },
+  "济因生物": {
+   "items": [
+    {
+     "asset": "CD19 体内 CAR-T",
+     "target": "CD19 靶向慢病毒体内 CAR-T（VivoExpress）",
+     "indication": "复发难治 B-ALL",
+     "stage_note": "第九二〇医院研究者发起的临床研究，2024 年 10 月披露单例 MRD 阴性 CR",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "iCAR-NK 系列",
+     "target": "iPS 来源 CAR-NK",
+     "indication": "血液瘤与实体瘤",
+     "stage_note": "2022 年种子轮资金用于早期开发，后续进展未披露",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "锋寻生物": {
+   "items": [
+    {
+     "asset": "首条体内 CAR-T 管线",
+     "target": "慢病毒体内 CAR-T，基于临床已验证靶点，具体靶点未披露",
+     "indication": "血液瘤",
+     "stage_note": "研究者发起的临床研究，同时准备 IND",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "新一代体内 CAR-T",
+     "target": "AI 生成膜融合蛋白包膜慢病毒，多靶点与装甲型设计",
+     "indication": "血液瘤、实体瘤与自免",
+     "stage_note": "2026 年 10 月披露已进入研究者发起的临床研究",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ]
+  },
+  "云顶新耀": {
+   "items": [
+    {
+     "asset": "EVM18（EVM18001）",
+     "target": "mRNA 编码 CAR，靶向 LNP 体内生成 CAR-T，靶点未披露",
+     "indication": "难治性 SLE、重症肌无力、系统性硬化症",
+     "stage_note": "NCT07470151 首次人体研究者发起的临床研究，2026 年 3 月启动，计划 12 例；全球 IND 推进中",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "EVM16",
+     "target": "个性化新抗原 mRNA 肿瘤疫苗",
+     "indication": "晚期实体瘤，单药及联合替雷利珠单抗",
+     "stage_note": "AACR 2026 披露 9 例首次人体数据，计划 2026 年第四季度启动 Ib 期研究者发起的临床研究",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "希布替尼（EVER001）",
+     "target": "BTK 抑制剂",
+     "indication": "原发性膜性肾病、FSGS、MCD、IgA 肾病",
+     "stage_note": "52 周 Ib/IIa 期结果积极，中国启动 II 期篮式试验",
+     "partner": "Travere Therapeutics（海外权益）",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "耐赋康",
+     "target": "布地奈德肠溶胶囊",
+     "indication": "IgA 肾病",
+     "stage_note": "2026 年上半年销售收入 8.89 亿元",
+     "partner": "引进产品",
+     "stage": "已上市",
+     "source": "报告"
+    }
+   ],
+   "note": "另有维适平、依嘉已上市，星必妥、乐瑞泊、LNZ100、MT1013 等引进资产处于注册阶段"
+  },
+  "明慧医药": {
+   "items": [
+    {
+     "asset": "MHB088C",
+     "target": "B7-H3 ADC",
+     "indication": "复发小细胞肺癌，另覆盖去势抵抗性前列腺癌等实体瘤",
+     "stage_note": "中国开展单药 III 期，I/II 期入组超 300 例",
+     "partner": "齐鲁制药（大中华区）",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "MHB036C",
+     "target": "TROP2 ADC",
+     "indication": "非小细胞肺癌、乳腺癌",
+     "stage_note": "与 MHB039A 联用开发，期别未披露",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "MHB039A",
+     "target": "PD-1/VEGF 双抗",
+     "indication": "实体瘤",
+     "stage_note": "2025 年 8 月新闻稿称处于 II 期",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "MHB018A",
+     "target": "IGF-1R 皮下抗体",
+     "indication": "甲状腺眼病",
+     "stage_note": "四项关键 III 期，其中中国两项、全球两项",
+     "partner": "ASKA Pharmaceutical（日本）",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "MH004",
+     "target": "外用 JAK 抑制剂",
+     "indication": "轻中度特应性皮炎",
+     "stage_note": "已在中国递交上市申请，递交时间报道不一",
+     "partner": "",
+     "stage": "申报上市",
+     "source": "报告"
+    }
+   ],
+   "note": "截至 2026 年 7 月共 11 款候选产品"
+  },
+  "安领科生物": {
+   "items": [
+    {
+     "asset": "ALK201",
+     "target": "FGFR2b ADC",
+     "indication": "FGFR2b 过表达实体瘤",
+     "stage_note": "中美澳全球 I 期，公司拟推进关键注册临床",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ALK202",
+     "target": "EGFR/cMET 双抗 ADC",
+     "indication": "非小细胞肺癌，拓展其他生物标志物定义肿瘤",
+     "stage_note": "已有早期临床数据（宣称）",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "遮蔽型 TCE 平台及自免多抗项目",
+     "target": "未披露",
+     "indication": "肿瘤与自免",
+     "stage_note": "",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "多禧生物": {
+   "items": [
+    {
+     "asset": "DXC006",
+     "target": "CD56 ADC（拓扑异构酶 I 抑制剂载荷）",
+     "indication": "小细胞肺癌、神经内分泌肿瘤",
+     "stage_note": "中国 I 期数据 ASCO 2026 口头报告，联合免疫检查点抑制剂 Ib/II 期计划 2026 年 6 月启动",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "DXC016",
+     "target": "c-Met ADC（皮下给药）",
+     "indication": "未披露",
+     "stage_note": "BioWorld 报道临床前数据",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "3 款临床前 ADC",
+     "target": "未披露",
+     "indication": "实体瘤",
+     "stage_note": "2024 年 12 月授权",
+     "partner": "Aadi Bioscience（与药明生物联合）",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "公司称 40 余款 ADC 中 6 款进入临床，其余临床资产名称与期别未能核实"
+  },
+  "普众发现": {
+   "items": [
+    {
+     "asset": "AMT-676",
+     "target": "CDH17 ADC",
+     "indication": "结直肠癌等消化道肿瘤",
+     "stage_note": "ESMO GI 2026 中期数据，2026 年 6 月 CDE 拟纳入突破性治疗品种",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "AMT-253",
+     "target": "MUC18 ADC（依喜替康载荷，DAR 约 8）",
+     "indication": "黑色素瘤、子宫内膜癌、宫颈鳞癌、子宫平滑肌肉瘤",
+     "stage_note": "澳大利亚 Ia 期与中国 I/II 期，ESMO 2025 数据",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "AMT-116",
+     "target": "CD44v9 ADC",
+     "indication": "EGFR 野生型非小细胞肺癌及其他晚期实体瘤",
+     "stage_note": "ESMO 2025 初步数据",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ADCE-T02（AMT-754）",
+     "target": "组织因子 ADC",
+     "indication": "实体瘤",
+     "stage_note": "Adcendo 计划在澳大利亚开展 I 期，当前进度待核实",
+     "partner": "Adcendo（大中华区以外）",
+     "stage": "I 期",
+     "source": "报告"
+    }
+   ],
+   "note": "2024 年报道另有叶酸受体 α ADC 处于 I 期，代号未披露"
+  },
+  "康宁杰瑞": {
+   "items": [
+    {
+     "asset": "JSKN003",
+     "target": "HER2 双表位 ADC",
+     "indication": "HER2 阳性乳腺癌、HER2 低表达乳腺癌等",
+     "stage_note": "4 项 III 期，头对头 T-DM1 研究已完成入组，预计读出后 pre-BLA 沟通",
+     "partner": "石药津曼特（中国大陆）",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "JSKN016",
+     "target": "TROP2/HER3 双抗 ADC",
+     "indication": "三阴性乳腺癌、HR 阳性乳腺癌、肺癌",
+     "stage_note": "三阴性乳腺癌 III 期已启动，HR 阳性乳腺癌后线单药 III 期获 CDE 同意",
+     "partner": "Pathos AI（大中华区以外）",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "KN026",
+     "target": "HER2 双抗",
+     "indication": "HER2 阳性胃癌与胃食管结合部癌、HER2 阳性乳腺癌",
+     "stage_note": "胃癌 2026 年 5 月获批，两项乳腺癌适应症上市申请 2026 年 8 月获受理并纳入优先审评",
+     "partner": "未披露",
+     "stage": "已上市",
+     "source": "报告"
+    }
+   ]
+  },
+  "正序生物": {
+   "items": [
+    {
+     "asset": "CS-101",
+     "target": "HBG1/2 启动子 tBE 碱基编辑，自体造血干细胞",
+     "indication": "输血依赖型 β-地中海贫血、镰状细胞病",
+     "stage_note": "2024 年 4 月获 NMPA 临床默示许可，I 期已完成；IIT 结果 2026 年 4 月发表于 Nature；累计治疗近 20 例",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "CS-206",
+     "target": "碱基编辑",
+     "indication": "镰状细胞病",
+     "stage_note": "IIT，已治疗数例患者",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "CS-121",
+     "target": "体内碱基编辑",
+     "indication": "高胆固醇血症",
+     "stage_note": "IIT，已治疗数例患者",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ]
+  },
+  "邦耀生物": {
+   "items": [
+    {
+     "asset": "BRL-101",
+     "target": "自体造血干细胞基因编辑，提升胎儿血红蛋白",
+     "indication": "输血依赖型 β-地中海贫血、镰状细胞病",
+     "stage_note": "国内注册性 II 期 30 例全部给药，均达到 TI6，随访评估 TI12，准备注册申报",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "BRL-303",
+     "target": "CD19 通用型 CAR-T（TyUCell 平台）",
+     "indication": "难治性自身免疫病",
+     "stage_note": "研究者发起研究 3 例数据 2024 年 7 月发表于 Cell",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ],
+   "note": "另有非病毒 PD1 定点整合 CAR-T、体内细胞治疗等管线，进度未逐一核实"
+  },
+  "益杰立科": {
+   "items": [
+    {
+     "asset": "EPI-003",
+     "target": "HBV cccDNA 与整合 DNA 表观沉默，LNP 递送 mRNA",
+     "indication": "慢性乙型肝炎功能性治愈",
+     "stage_note": "澳大利亚、新西兰、香港 I 期进行中；2025 年 12 月获 FDA IND，2026 年 1 月获 NMPA IND",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "EPI-001",
+     "target": "PCSK9 表观沉默",
+     "indication": "高胆固醇血症",
+     "stage_note": "国内研究者发起试验",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ],
+   "note": "另有多个临床前项目，未披露名称"
+  },
+  "辉大基因": {
+   "items": [
+    {
+     "asset": "HG204",
+     "target": "MECP2 mRNA，hfCas13Y RNA 编辑，单 AAV",
+     "indication": "MECP2 重复综合征",
+     "stage_note": "HERO 首次人体试验，北京大学第一医院，2024 年 12 月宣布首例给药；FDA 孤儿药与罕见儿科病认定",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "HG302",
+     "target": "DMD 基因 DNA 编辑，AAV 全身给药",
+     "indication": "杜氏肌营养不良",
+     "stage_note": "IIT 实际入组 4 例，高剂量组 1 例 2025 年 8 月死亡；2026 年 2 月登记状态更新为完成",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "HG004",
+     "target": "RPE65 基因替代",
+     "indication": "RPE65 相关遗传性视网膜病",
+     "stage_note": "LIGHT 与 STAR 试验；FDA 孤儿药与罕见儿科病认定",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "HG202",
+     "target": "RNA 编辑",
+     "indication": "新生血管性年龄相关性黄斑变性",
+     "stage_note": "SIGHT-I 与 BRIGHT 试验",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    }
+   ]
+  },
+  "本导基因": {
+   "items": [
+    {
+     "asset": "BD111",
+     "target": "HSV-1 基因组 CRISPR 编辑，VLP 递送",
+     "indication": "复发性 I 型单纯疱疹病毒基质型角膜炎",
+     "stage_note": "2025 年 7 月 21 日 II 期首例给药，12 家中心",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "BD211",
+     "target": "HBB 基因添加（βA-T87Q），慢病毒修饰自体 CD34+ 细胞",
+     "indication": "输血依赖型 β-地中海贫血",
+     "stage_note": "NCT06465550，招募中",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    }
+   ],
+   "note": "另有青光眼、湿性 AMD、HPV 感染等方向，进度未核实"
+  },
+  "瑞风生物": {
+   "items": [
+    {
+     "asset": "RM-001",
+     "target": "HBG1/2 启动子 BCL11A 结合位点，CRISPR 编辑自体 CD34+ 细胞",
+     "indication": "输血依赖型 β-地中海贫血",
+     "stage_note": "2022 年 11 月获 NMPA 默示许可；IIT 7 例加 I 期 12 例全部摆脱输血；确证性临床筹备中",
+     "partner": "Nouvogenes Therapeutics（泰国）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "RM-004",
+     "target": "基因编辑",
+     "indication": "α-地中海贫血",
+     "stage_note": "完成首例治疗",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "RM-101",
+     "target": "基因编辑",
+     "indication": "Usher 综合征相关视网膜病变",
+     "stage_note": "2024 年获中美 IND",
+     "partner": "",
+     "stage": "IND",
+     "source": "报告"
+    }
+   ],
+   "note": "中枢与肝脏体内编辑管线处于临床前"
+  },
+  "微光基因": {
+   "items": [
+    {
+     "asset": "乙肝项目",
+     "target": "HBV 表观沉默，LNP 或 VLP 递送",
+     "indication": "慢性乙型肝炎",
+     "stage_note": "拟推进 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "降脂项目",
+     "target": "PCSK9 等表观沉默",
+     "indication": "高胆固醇血症",
+     "stage_note": "拟推进 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "资产代号未披露"
+  },
+  "岸迈生物": {
+   "items": [
+    {
+     "asset": "EMB-01",
+     "target": "EGFR×cMET 双抗",
+     "indication": "结直肠癌等消化道肿瘤",
+     "stage_note": "核心产品",
+     "partner": "无",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "EMB-06",
+     "target": "BCMA×CD3 TCE",
+     "indication": "多发性骨髓瘤",
+     "stage_note": "大中华区以外权益授予 Vignette Bio",
+     "partner": "Vignette Bio（后被 Candid 收购）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "EMB-07",
+     "target": "ROR1×CD3 TCE",
+     "indication": "血液肿瘤与实体瘤",
+     "stage_note": "",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "EMB-15",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "TCE，期别未披露",
+     "partner": "未披露",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "EM1033、EM1034、EM1039、EM1042",
+     "target": "未披露",
+     "indication": "肿瘤与自免",
+     "stage_note": "TCE 候选分子",
+     "partner": "未披露",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "Excalipoint Therapeutics": {
+   "items": [
+    {
+     "asset": "EXP011（CTM012）",
+     "target": "DLL3×CD3×4-1BB 三抗",
+     "indication": "小细胞肺癌、神经内分泌肿瘤等 DLL3 阳性肿瘤",
+     "stage_note": "2025 年 10 月首例给药",
+     "partner": "乐普生物（许可方，享里程碑与特许权使用费）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "EXP012（CTM013）",
+     "target": "CDH17×CD3×4-1BB 三抗",
+     "indication": "结直肠癌、胃癌、胰腺癌",
+     "stage_note": "公司计划 2026 年推进另一款消化道肿瘤药物进入临床",
+     "partner": "乐普生物（许可方）",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "Immune Shield 与 Probody 项目",
+     "target": "未披露",
+     "indication": "肿瘤与自免",
+     "stage_note": "共六个项目中的其余项目",
+     "partner": "无",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "益科思特": {
+   "items": [
+    {
+     "asset": "YK012",
+     "target": "CD19×CD3 TCE",
+     "indication": "B 细胞急性淋巴细胞白血病、非霍奇金淋巴瘤",
+     "stage_note": "急淋 Ib/II 期 2024 年 5 月启动，NHL I 期",
+     "partner": "无",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "YK012",
+     "target": "CD19×CD3 TCE",
+     "indication": "原发性膜性肾病、系统性红斑狼疮",
+     "stage_note": "2025 年 10 月获 FDA IND，美国 I 期注册 NCT07234474，国内多中心研究进行中",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "YKST02",
+     "target": "BCMA×CD3 TCE",
+     "indication": "多发性骨髓瘤，拓展自免",
+     "stage_note": "2024 年 6 月首例给药",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "YKST03",
+     "target": "TROP2×CD3",
+     "indication": "实体瘤",
+     "stage_note": "研究阶段",
+     "partner": "无",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "泽璟制药": {
+   "items": [
+    {
+     "asset": "ZG006（Alveltamig）",
+     "target": "DLL3 双表位×CD3 三抗",
+     "indication": "三线及以上小细胞肺癌，拓展神经内分泌肿瘤",
+     "stage_note": "随机对照关键试验 2026 年 11 月期中分析达到主要终点，拟提交 Pre-BLA 沟通申请",
+     "partner": "艾伯维（大中华区以外权益选择权）",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ZG005",
+     "target": "PD-1×TIGIT 双抗",
+     "indication": "一线肝细胞癌、一线神经内分泌癌、宫颈癌",
+     "stage_note": "一线肝癌与神经内分泌癌 III 期入组中，宫颈癌 III 期与 CDE 沟通中",
+     "partner": "无",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "吉卡昔替尼（泽普平）",
+     "target": "JAK",
+     "indication": "骨髓纤维化、重度斑秃，强直性脊柱炎申报中",
+     "stage_note": "骨髓纤维化 2026 年 1 月纳入医保，斑秃 2026 年 6 月获批",
+     "partner": "无",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "多纳非尼（泽普生）",
+     "target": "多激酶抑制剂",
+     "indication": "肝细胞癌、甲状腺癌",
+     "stage_note": "两项适应症纳入医保",
+     "partner": "无",
+     "stage": "已上市",
+     "source": "报告"
+    }
+   ]
+  },
+  "科望医药": {
+   "items": [
+    {
+     "asset": "ES102",
+     "target": "OX40 六价激动剂抗体",
+     "indication": "晚期非小细胞肺癌（联合特瑞普利单抗）",
+     "stage_note": "核心产品，引自 Inhibrx",
+     "partner": "Inhibrx（许可方）、君实生物（临床合作）",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ES014",
+     "target": "CD39×TGFβ 双抗",
+     "indication": "实体瘤",
+     "stage_note": "国内 I 期剂量扩展已完成入组",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ES104",
+     "target": "VEGF×DLL4 双抗",
+     "indication": "胆道癌、结直肠癌、胃癌",
+     "stage_note": "期别未披露，大中华区权益引进",
+     "partner": "TRIGR Therapeutics（许可方，后并入 Compass）",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "ES009",
+     "target": "LILRB2 单抗",
+     "indication": "实体瘤",
+     "stage_note": "澳大利亚 I 期剂量递增完成",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "BiME 平台项目",
+     "target": "巨噬细胞衔接双抗",
+     "indication": "肿瘤",
+     "stage_note": "",
+     "partner": "安斯泰来",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "维立志博": {
+   "items": [
+    {
+     "asset": "LBL-024（奥帕替苏米单抗）",
+     "target": "PD-L1×4-1BB 双抗",
+     "indication": "二线及以上晚期肺外神经内分泌癌，探索小细胞肺癌、胆道癌、NSCLC",
+     "stage_note": "2026 年 7 月纳入优先审评，8 月 21 日获 NMPA 受理，预计 2027 年上半年获批",
+     "partner": "无",
+     "stage": "申报上市",
+     "source": "报告"
+    },
+    {
+     "asset": "LBL-034",
+     "target": "GPRC5D×CD3 TCE",
+     "indication": "复发难治多发性骨髓瘤",
+     "stage_note": "国内 I/II 期",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "LBL-033",
+     "target": "MUC16×CD3 TCE",
+     "indication": "卵巢癌、宫颈癌、子宫内膜癌等",
+     "stage_note": "",
+     "partner": "无",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "LBL-051",
+     "target": "CD19×BCMA×CD3 三抗 TCE",
+     "indication": "重症自身免疫病",
+     "stage_note": "欧洲 Ia 期 2026 年 8 月完成首批受试者入组",
+     "partner": "Oblenio Bio（全球权益）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "LBL-047",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "已触发中国 I 期里程碑",
+     "partner": "Dianthus Therapeutics（大中华区以外权益）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "LBL-043",
+     "target": "LILRB4×CD3 TCE",
+     "indication": "急性髓系白血病、多发性骨髓瘤",
+     "stage_note": "",
+     "partner": "无",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ]
+  },
+  "华深智药": {
+   "items": [
+    {
+     "asset": "HXN-1001",
+     "target": "半衰期延长型抗 TL1A 抗体",
+     "indication": "溃疡性结肠炎、克罗恩病",
+     "stage_note": "2026 年 4 月 IIa 期首例给药；澳大利亚健康受试者 I 期完成入组，半衰期约 8 周（公司口径）",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "HXN-1002",
+     "target": "α4β7×TL1A 双抗",
+     "indication": "溃疡性结肠炎、克罗恩病",
+     "stage_note": "2025 年 4 月授权赛诺菲",
+     "partner": "赛诺菲",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "HXN-1003",
+     "target": "TL1A×IL23 双抗",
+     "indication": "结肠炎与皮肤炎症",
+     "stage_note": "2025 年 4 月授权赛诺菲",
+     "partner": "赛诺菲",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "赛诺菲平台合作项目",
+     "target": "多个自免双抗",
+     "indication": "自身免疫与炎症疾病",
+     "stage_note": "2026 年 1 月签约",
+     "partner": "赛诺菲",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "基因泰克合作项目",
+     "target": "多个肿瘤双抗",
+     "indication": "肿瘤",
+     "stage_note": "2026 年 9 月签约，Earendil 负责至早期临床",
+     "partner": "基因泰克（罗氏）",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "另有约 19 个自研项目覆盖哮喘、COPD、特应性皮炎与实体瘤，多数处于临床前或 IND 准备阶段（行业媒体口径）"
+  },
+  "元思生肽": {
+   "items": [
+    {
+     "asset": "自研大环肽管线",
+     "target": "未披露",
+     "indication": "肿瘤、自免、代谢、罕见病",
+     "stage_note": "公司称加速推进至临床阶段，未披露具体资产",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "阿斯利康合作项目",
+     "target": "未披露",
+     "indication": "慢性疾病（罕见病、自免、代谢）",
+     "stage_note": "2025 年 3 月签约",
+     "partner": "阿斯利康",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ]
+  },
+  "分子之心": {
+   "platform": true,
+   "note": "AI 蛋白质设计平台 MoleculeOS，向药企与合成生物企业提供设计服务与授权，自研管线早期且未披露具体资产"
+  },
+  "方诺生科": {
+   "items": [
+    {
+     "asset": "TRV 合作项目",
+     "target": "TRV 选定的多个靶点",
+     "indication": "未披露",
+     "stage_note": "2026 年 11 月签约，处于发现阶段",
+     "partner": "Third Rock Ventures",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "自研抗体与蛋白药物",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ]
+  },
+  "百图生科": {
+   "platform": true,
+   "note": "生命科学基础大模型与 AI 发现平台，向药企与科研机构提供模型授权与研发服务，自研管线处于临床前且未披露具体资产"
+  },
+  "先为达生物": {
+   "items": [
+    {
+     "asset": "埃诺格鲁肽（XW003）",
+     "target": "cAMP 偏向型 GLP-1R 激动剂（注射）",
+     "indication": "2 型糖尿病；超重与肥胖",
+     "stage_note": "2026 年 1 月获批 2 型糖尿病，2026 年 3 月获批减重；OSA III 期，青少年肥胖 I 期",
+     "partner": "辉瑞（中国大陆商业化）；inno.N（韩国）",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "XW004",
+     "target": "口服埃诺格鲁肽",
+     "indication": "肥胖",
+     "stage_note": "I 期 30 mg 每日一次 6 周减重 6.8%，准备 II 期",
+     "partner": "Verdiva Bio（大中华区与韩国以外）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "XW014",
+     "target": "口服小分子 cAMP 偏向型 GLP-1R 激动剂",
+     "indication": "肥胖",
+     "stage_note": "已完成 I 期",
+     "partner": "",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "XW015 与 XW016",
+     "target": "胰淀素受体激动剂",
+     "indication": "肥胖",
+     "stage_note": "",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "XW019 与 XW020",
+     "target": "多靶点激动剂；XW019 为月制剂",
+     "indication": "肥胖",
+     "stage_note": "XW019 处于临床开发（行业媒体口径）",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ]
+  },
+  "质肽生物": {
+   "items": [
+    {
+     "asset": "佐维格鲁肽（ZT002）",
+     "target": "GLP-1R 激动剂（每月一次）",
+     "indication": "超重与肥胖",
+     "stage_note": "计划 2027 年二季度完成 III 期",
+     "partner": "",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ZT006",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "与 ZT002 同步推进早期商业化，品种待核实",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    },
+    {
+     "asset": "ZT003",
+     "target": "未披露",
+     "indication": "代谢疾病",
+     "stage_note": "列入募资用途",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "早期多肽组合",
+     "target": "口服 GLP-1、GLP-1 与 FGF21、月制剂胰淀素、GLP-1 与 GIP 与胰淀素",
+     "indication": "肥胖与代谢疾病",
+     "stage_note": "期别未逐一披露，推断为临床前",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    }
+   ],
+   "note": "投资界报道称 2 款 1 类创新药与 1 款国产生物类似药处于临床"
+  },
+  "德睿智药": {
+   "items": [
+    {
+     "asset": "MDR-001",
+     "target": "口服小分子 GLP-1R 激动剂",
+     "indication": "超重与肥胖、2 型糖尿病",
+     "stage_note": "IIb 期 24 周减重 8.2% 至 10.3%；III 期研究名称 MOBILE（待核实），公司预计 2 至 3 年后上市",
+     "partner": "",
+     "stage": "III 期",
+     "source": "报告"
+    }
+   ],
+   "note": "其余跨模态、跨靶点管线未具名"
+  },
+  "鸿运华宁": {
+   "items": [
+    {
+     "asset": "GMA106",
+     "target": "GIPR 拮抗与 GLP-1R 激动抗体融合分子",
+     "indication": "超重与肥胖",
+     "stage_note": "澳大利亚 I 期完成；国内 Ib/II 期申请获 CDE 受理（受理年份待核实）",
+     "partner": "中国生物制药（大中华区）",
+     "stage": "I 期",
+     "source": "报告"
+    },
+    {
+     "asset": "GMA102（格鲁塔珠单抗）",
+     "target": "GLP-1R 抗体",
+     "indication": "2 型糖尿病",
+     "stage_note": "数据库口径，状态与进度待核实",
+     "partner": "",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "GMA301",
+     "target": "抗体（PAH）",
+     "indication": "肺动脉高压",
+     "stage_note": "2020 年报道为早期开发",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ]
+  },
+  "歌礼制药": {
+   "items": [
+    {
+     "asset": "ASC30",
+     "target": "口服小分子全偏向型 GLP-1R 激动剂",
+     "indication": "肥胖与超重（含合并 2 型糖尿病）",
+     "stage_note": "AURORA-1（NCT07743463）与 AURORA-2（NCT07743450），约 4600 人，预计 2028 年三季度读出",
+     "partner": "",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ASC30",
+     "target": "口服小分子 GLP-1R 激动剂",
+     "indication": "2 型糖尿病",
+     "stage_note": "美国 13 周 II 期（NCT07321678）2026 年 10 月公布积极顶线结果",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    },
+    {
+     "asset": "ASC30_48FDC 与 ASC30_48_39FDC",
+     "target": "GLP-1R 与 GIPR 双靶；GLP-1R、GIPR 与胰淀素三靶口服复方",
+     "indication": "肥胖",
+     "stage_note": "计划 2026 年四季度递交 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "ASC39 与 ASC30_39FDC",
+     "target": "胰淀素受体激动剂及与 GLP-1R 复方",
+     "indication": "肥胖",
+     "stage_note": "计划 2026 年三季度递交 IND",
+     "partner": "",
+     "stage": "临床前",
+     "source": "报告"
+    },
+    {
+     "asset": "ASC36、ASC35、ASC37",
+     "target": "胰淀素、GLP-1R 与 GIPR、GLP-1R 与 GIPR 与 GCGR 长效多肽",
+     "indication": "肥胖",
+     "stage_note": "ASC37 已启动美国 I 期（公司新闻稿）",
+     "partner": "",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ]
+  },
+  "信达生物": {
+   "items": [
+    {
+     "asset": "玛仕度肽（信尔美）",
+     "target": "GCG/GLP-1 双受体激动剂",
+     "indication": "超重与肥胖长期体重管理；2 型糖尿病",
+     "stage_note": "2025 年 6 月获批减重，2025 年 9 月获批 2 型糖尿病，2026 年 11 月 2 型糖尿病适应症纳入国家医保",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "玛仕度肽 15 mg",
+     "target": "GCG/GLP-1 双受体激动剂",
+     "indication": "中重度肥胖",
+     "stage_note": "Ib/II 期头对头替尔泊肽（NCT07000955）44 周达主要终点",
+     "partner": "",
+     "stage": "II 期",
+     "source": "报告"
+    }
+   ],
+   "note": "公司另有肿瘤、自免等多条管线，本报告仅列代谢相关资产"
+  },
+  "国仪公司": {
+   "platform": true,
+   "note": "高端科学仪器制造商，电镜（2025 年收入占比 56.29%）、EPR 波谱仪与量子精密测量仪器为主"
+  },
+  "华大智造": {
+   "platform": true,
+   "note": "国产测序仪与实验室自动化平台，前三季度全读长测序收入约占主营 80%，另有多组学与智能自动化业务"
+  },
+  "真迈生物": {
+   "platform": true,
+   "note": "国产基因测序仪及试剂芯片制造商，覆盖低通量至超高通量，3 款测序仪获三类医疗器械注册证"
+  },
+  "齐碳科技": {
+   "platform": true,
+   "note": "国产纳米孔基因测序仪及芯片试剂制造商，低中高通量产品 QNome、QPursue、QPinnacle2"
+  },
+  "水木未来": {
+   "platform": true,
+   "note": "冷冻电镜结构解析与药物发现服务平台，并构建冷冻电镜结构数据产品"
+  },
+  "超维景": {
+   "platform": true,
+   "note": "微型化多光子显微成像仪器制造商，面向脑科学与生物医学研究，拓展脑机接口方向"
+  },
+  "瀚辰光翼": {
+   "platform": true,
+   "note": "生命科学实验室自动化设备与无人值守实验室方案提供商，以农业分子育种检测为主，延伸至分子诊断与科研"
+  },
+  "新格元生物": {
+   "platform": true,
+   "note": "单细胞多组学仪器、试剂与数据分析一体化平台，服务科研、药企与医院"
+  },
+  "康龙化成": {
+   "platform": true,
+   "note": "一体化 CRDMO，以药物发现客户导流至小分子 CDMO，2026 年上半年 CDMO 收入 18.84 亿元"
+  },
+  "九洲药业": {
+   "platform": true,
+   "note": "小分子原料药与中间体 CDMO，诺华为第一大客户，2026 年起扩建多肽 TIDES 产能"
+  },
+  "博腾股份": {
+   "platform": true,
+   "note": "小分子原料药 CDMO 为主，延伸小分子制剂与 CGT CDMO"
+  },
+  "诺泰生物": {
+   "platform": true,
+   "note": "多肽与寡核苷酸原料药及定制 CDMO，寡核苷酸年产能 1000 公斤"
+  },
+  "药石科技": {
+   "platform": true,
+   "note": "分子砌块导流的小分子一体化 CRDMO，后端 CDMO 收入占比 84%"
+  },
+  "皓元医药": {
+   "platform": true,
+   "note": "前端生命科学试剂加后端小分子与 ADC Payload-Linker CRDMO，累计承接 ADC 项目超 100 个"
+  },
+  "蓝晓科技": {
+   "platform": true,
+   "note": "吸附分离材料龙头，生命科学板块以多肽与小核酸固相合成载体为核心并延伸至层析介质"
+  },
+  "赛分科技": {
+   "platform": true,
+   "note": "液相色谱材料企业，工业纯化层析介质为主要增长来源"
+  },
+  "多宁生物": {
+   "platform": true,
+   "note": "一站式生物工艺耗材平台，覆盖培养基、一次性耗材、过滤纯化与实验室产品"
+  },
+  "澳斯康生物": {
+   "platform": true,
+   "note": "国产细胞培养基与生物药、ADC CDMO 一体化平台"
+  },
+  "乐纯生物": {
+   "platform": true,
+   "note": "一次性生物工艺耗材企业，覆盖 SUS、生物反应器、过滤纯化与培养基"
+  },
+  "金仪盛世": {
+   "platform": true,
+   "note": "一次性生物反应器与配套袋体、膜材及耗材国产化企业"
+  },
+  "百普赛斯": {
+   "platform": true,
+   "note": "重组蛋白试剂与 GMP 级细胞治疗和生物药原料供应商，海外收入占比超过六成"
+  },
+  "京东健康": {
+   "platform": true,
+   "note": "线上医药零售与互联网医疗平台，创新药院外首发渠道"
+  },
+  "阿里健康": {
+   "platform": true,
+   "note": "医药自营零售、平台与药品追溯数字化服务，统筹阿里集团医药电商"
+  },
+  "康哲药业": {
+   "items": [
+    {
+     "asset": "百卢妥（磷酸芦可替尼乳膏）",
+     "target": "JAK1/2 抑制剂外用",
+     "indication": "白癜风",
+     "stage_note": "2026 年 1 月获批，另一适应症上市申请获受理",
+     "partner": "引进产品，合作方未在已打开来源中披露",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "柯美奇拜单抗（MG-K10）",
+     "target": "未披露",
+     "indication": "鼻炎（另有适应症未披露）",
+     "stage_note": "上市申请获受理",
+     "partner": "",
+     "stage": "申报上市",
+     "source": "报告"
+    },
+    {
+     "asset": "金速希（斯乐韦米单抗注射液）",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "2026 年获批",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "亿福欣（德昔度司他片）",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "2026 年获批",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "CMS-D008",
+     "target": "INHBE siRNA",
+     "indication": "未披露",
+     "stage_note": "2026 年上半年 IND 获批",
+     "partner": "自研",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "CMS-D001",
+     "target": "TYK2 抑制剂",
+     "indication": "未披露",
+     "stage_note": "2026 年上半年 IND 获批",
+     "partner": "自研",
+     "stage": "IND",
+     "source": "报告"
+    },
+    {
+     "asset": "CMS-D017",
+     "target": "补体因子 B 抑制剂",
+     "indication": "未披露",
+     "stage_note": "2026 年上半年 IND 获批",
+     "partner": "自研",
+     "stage": "IND",
+     "source": "报告"
+    }
+   ],
+   "note": "另有黛力新、优思弗、波依定等集采品种与新活素等成熟产品"
+  },
+  "百洋制药集团": {
+   "platform": true,
+   "note": "医药品牌运营与创新药械商业化平台，自有品牌迪巧、甘纤乐、纽特舒玛贡献主要利润"
+  },
+  "水滴公司": {
+   "platform": true,
+   "note": "互联网健康保险经纪与技术服务平台，兼营医疗众筹与数字化临床试验患者招募"
+  },
+  "国药控股": {
+   "platform": true,
+   "note": "全国性医药与器械分销及零售网络，创新药与国谈品种是主要增量"
+  },
+  "石药集团": {
+   "items": [
+    {
+     "asset": "SYS6010",
+     "target": "EGFR ADC",
+     "indication": "二线 EGFR 突变非小细胞肺癌、食管鳞癌",
+     "stage_note": "肺癌 III 期完成末例入组；食管鳞癌 2026 年 5 月纳入突破性治疗品种；获 FDA 快速通道",
+     "partner": "",
+     "stage": "III 期",
+     "source": "报告"
+    },
+    {
+     "asset": "恩朗苏拜单抗",
+     "target": "PD-1",
+     "indication": "肿瘤",
+     "stage_note": "持续推进院内准入",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "恩益克（乌司奴单抗注射液）",
+     "target": "IL-12/IL-23",
+     "indication": "自身免疫病",
+     "stage_note": "2026 年 5 月获批，6 月启动商业化",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "YS2302018",
+     "target": "Lp(a) 小分子抑制剂",
+     "indication": "心血管疾病",
+     "stage_note": "2024 年授权阿斯利康",
+     "partner": "阿斯利康",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ],
+   "note": "仿制药大品种包括恩必普、多美素、津优力、玄宁等"
+  },
+  "中国生物制药": {
+   "items": [
+    {
+     "asset": "罗伐昔替尼",
+     "target": "JAK/ROCK 双抑制剂",
+     "indication": "未披露",
+     "stage_note": "2026 年 3 月全球权益授权赛诺菲",
+     "partner": "赛诺菲",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "TQC3721",
+     "target": "PDE3/4 抑制剂",
+     "indication": "慢性阻塞性肺疾病",
+     "stage_note": "2026 年 7 月海外权益授权阿斯利康",
+     "partner": "阿斯利康",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "bepirovirsen",
+     "target": "HBV 反义寡核苷酸",
+     "indication": "慢性乙型肝炎功能性治愈",
+     "stage_note": "自 GSK 引进",
+     "partner": "GSK",
+     "stage": "未披露",
+     "source": "报告"
+    }
+   ],
+   "note": "2026 年已获批安煦、普亦克、欣璞落、泽普思等创新药"
+  },
+  "齐鲁制药": {
+   "items": [
+    {
+     "asset": "齐倍安",
+     "target": "宫颈癌免疫治疗组合抗体",
+     "indication": "宫颈癌",
+     "stage_note": "国内累计治疗超 3 万例患者（企业自述）",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "雷珠单抗注射液",
+     "target": "VEGF-A，生物类似药",
+     "indication": "眼底血管性疾病",
+     "stage_note": "已进入 14 个欧洲国家临床市场",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "启欣可",
+     "target": "未披露",
+     "indication": "未披露",
+     "stage_note": "全部临床试验在中国患者中完成",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    }
+   ],
+   "note": "仿制药产品 222 个通过一致性评价，109 个中标国家集采"
+  },
+  "扬子江药业集团": {
+   "items": [
+    {
+     "asset": "法赞雷生片",
+     "target": "食欲素双受体拮抗剂",
+     "indication": "成人失眠",
+     "stage_note": "2026 年获批，III 期纳入 1034 例成人",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "盐酸妥诺达非片",
+     "target": "未披露",
+     "indication": "男性勃起功能障碍",
+     "stage_note": "1 类新药",
+     "partner": "",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "8MW0511",
+     "target": "长效 G-CSF",
+     "indication": "中性粒细胞减少症",
+     "stage_note": "圣森生物负责商业化",
+     "partner": "迈威生物",
+     "stage": "未披露",
+     "source": "报告"
+    },
+    {
+     "asset": "CDH17 ADC",
+     "target": "CDH17",
+     "indication": "消化系统肿瘤",
+     "stage_note": "早期临床",
+     "partner": "",
+     "stage": "临床",
+     "source": "报告"
+    }
+   ],
+   "note": "仿制药约 180 个规格通过一致性评价；另有中药 1.1 类新药益气通窍丸已上市"
+  },
+  "科伦药业": {
+   "platform": true,
+   "note": "大输液与非输液仿制药制造销售，配套抗生素中间体，创新药通过控股子公司科伦博泰开展"
+  },
+  "华海药业": {
+   "platform": true,
+   "note": "原料药与仿制药一体化制造销售，覆盖国内集采与美国市场，创新药由子公司华奥泰推进，瑞西奇拜单抗 2026 年 7 月获批"
+  },
+  "复星医药": {
+   "items": [
+    {
+     "asset": "斯鲁利单抗（汉斯状）",
+     "target": "PD-1",
+     "indication": "肺癌、食管癌、围手术期胃癌等",
+     "stage_note": "约 50 个国家获批，2026 年上半年降价",
+     "partner": "卫材、雅培（海外区域权益）",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "生物类似药组合",
+     "target": "多靶点",
+     "indication": "肿瘤与自免",
+     "stage_note": "含帕妥珠单抗等，面临生物类似药集采",
+     "partner": "山德士（至多 10 个生物类似药框架合作）",
+     "stage": "已上市",
+     "source": "报告"
+    },
+    {
+     "asset": "GR1803",
+     "target": "BCMA×CD3 双抗",
+     "indication": "多发性骨髓瘤",
+     "stage_note": "上市申请已受理",
+     "partner": "无",
+     "stage": "申报上市",
+     "source": "报告"
+    },
+    {
+     "asset": "SAF-189（复瑞替尼）",
+     "target": "ALK",
+     "indication": "非小细胞肺癌",
+     "stage_note": "上市申请已受理",
+     "partner": "无",
+     "stage": "申报上市",
+     "source": "报告"
+    },
+    {
+     "asset": "AR1001",
+     "target": "多机制小分子",
+     "indication": "早期阿尔茨海默病",
+     "stage_note": "全球 III 期 2026 年 7 月末例患者末次访视，顶线数据预计年内",
+     "partner": "AriBio（许可方）",
+     "stage": "III 期",
+     "source": "报告"
+    }
+   ]
+  },
+  "华东医药": {
+   "platform": true,
+   "note": "专科仿制药与创新药工业、医药商业、医美与工业微生物多元经营，近 20 款创新产品上市，GLP-1 管线 HDM1002 减重 III 期达到主要终点"
   }
  }
 }
